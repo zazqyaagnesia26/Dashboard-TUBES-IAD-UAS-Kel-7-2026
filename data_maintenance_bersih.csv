@@ -1,0 +1,101 @@
+id_maintenance,tanggal,id_mesin,nama_mesin,tipe_mesin,lokasi,tipe_kerusakan,biaya_perbaikan,durasi_downtime_jam
+1,2025-03-25,M002,Press-02,Stamping,Lantai A,Overheat,11332758.0,32.4
+2,2025-02-28,M001,Press-01,Stamping,Lantai A,Overheat,11197344.0,31.4
+3,2025-05-01,M002,Press-02,Stamping,Lantai A,Sensor Error,1287921.0,16.0
+4,2025-02-15,M004,Welding-02,Welding,Lantai B,Hidrolik Bocor,2477867.0,26.1
+5,2025-02-21,M002,Press-02,Stamping,Lantai A,Overheat,965372.0,20.7
+6,2025-04-30,M004,Welding-02,Welding,Lantai B,Sensor Error,2982419.0,12.7
+7,2025-06-13,M002,Press-02,Stamping,Lantai A,Overheat,8882761.0,20.1
+8,2025-05-14,M002,Press-02,Stamping,Lantai A,Overheat,9077923.0,30.2
+9,2025-03-05,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,6796606.0,8.4
+10,2025-05-27,M001,Press-01,Stamping,Lantai A,Sensor Error,14712669.0,1.9
+11,2025-01-09,M004,Welding-02,Welding,Lantai B,Belt Putus,6217642.0,29.2
+12,2025-05-07,M002,Press-02,Stamping,Lantai A,Bearing Aus,8598061.0,0.9
+13,2025-02-03,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,3966405.0,36.0
+14,2025-02-11,M004,Welding-02,Welding,Lantai B,Belt Putus,11335657.0,1.4
+15,2025-04-14,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,9588759.0,25.5
+16,2025-04-09,M002,Press-02,Stamping,Lantai A,Belt Putus,974356.0,15.6
+17,2025-05-19,M005,Assembly-01,Assembly,Lantai C,Overheat,11921532.0,3.4
+18,2025-01-15,M005,Assembly-01,Assembly,Lantai C,Hidrolik Bocor,13375680.0,4.4
+19,2025-04-04,M003,Welding-01,Welding,Lantai B,Overheat,9898504.0,25.5
+20,2025-02-05,M003,Welding-01,Welding,Lantai B,Overheat,8324690.0,23.5
+21,2025-06-29,M002,Press-02,Stamping,Lantai A,Overheat,5146725.0,32.4
+22,2025-01-14,M001,Press-01,Stamping,Lantai A,Hidrolik Bocor,5505785.0,17.8
+23,2025-05-17,M005,Assembly-01,Assembly,Lantai C,Hidrolik Bocor,7053687.0,13.6
+24,2025-01-17,M002,Press-02,Stamping,Lantai A,Sensor Error,1765977.0,14.4
+25,2025-01-20,M001,Press-01,Stamping,Lantai A,Overheat,4501170.0,25.2
+26,2025-05-14,M001,Press-01,Stamping,Lantai A,Hidrolik Bocor,6539782.0,24.7
+27,2025-04-18,M004,Welding-02,Welding,Lantai B,Bearing Aus,4726994.0,2.7
+28,2025-05-14,M003,Welding-01,Welding,Lantai B,Sensor Error,8891217.0,23.8
+29,2025-06-20,M002,Press-02,Stamping,Lantai A,Belt Putus,6956216.0,11.3
+30,2025-02-13,M003,Welding-01,Welding,Lantai B,Overheat,7665553.0,35.0
+31,2025-04-01,M002,Press-02,Stamping,Lantai A,Sensor Error,14365101.0,22.5
+32,2025-02-16,M002,Press-02,Stamping,Lantai A,Overheat,2838193.0,4.7
+33,2025-04-23,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,3175200.0,20.5
+34,2025-03-30,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,7002222.0,35.1
+35,2025-01-07,M004,Welding-02,Welding,Lantai B,Sensor Error,11643513.0,34.1
+36,2025-05-20,M005,Assembly-01,Assembly,Lantai C,Hidrolik Bocor,9885037.0,11.0
+37,2025-05-27,M002,Press-02,Stamping,Lantai A,Belt Putus,11063885.0,33.2
+38,2025-05-03,M002,Press-02,Stamping,Lantai A,Overheat,10331121.0,4.6
+39,2025-02-26,M004,Welding-02,Welding,Lantai B,Hidrolik Bocor,1840976.0,2.5
+40,2025-02-26,M003,Welding-01,Welding,Lantai B,Overheat,826955.0,19.6
+41,2025-01-23,M005,Assembly-01,Assembly,Lantai C,Sensor Error,3319526.0,11.8
+42,2025-06-20,M003,Welding-01,Welding,Lantai B,Sensor Error,2645216.0,30.8
+43,2025-03-14,M003,Welding-01,Welding,Lantai B,Hidrolik Bocor,4967237.0,16.3
+44,2025-04-24,M004,Welding-02,Welding,Lantai B,Sensor Error,4685193.0,29.1
+45,2025-04-17,M002,Press-02,Stamping,Lantai A,Belt Putus,9170068.0,5.6
+46,2025-05-15,M003,Welding-01,Welding,Lantai B,Bearing Aus,7665553.0,21.5
+47,2025-06-13,M003,Welding-01,Welding,Lantai B,Sensor Error,3035949.0,16.9
+48,2025-02-21,M002,Press-02,Stamping,Lantai A,Sensor Error,4697216.0,17.9
+49,2025-05-30,M002,Press-02,Stamping,Lantai A,Sensor Error,7665553.0,17.0
+50,2025-03-09,M002,Press-02,Stamping,Lantai A,Sensor Error,2300565.0,24.1
+51,2025-06-26,M002,Press-02,Stamping,Lantai A,Bearing Aus,2230643.0,10.3
+52,2025-04-03,M005,Assembly-01,Assembly,Lantai C,Sensor Error,8700832.0,31.3
+53,2025-06-27,M001,Press-01,Stamping,Lantai A,Hidrolik Bocor,7931625.0,20.9
+54,2025-01-15,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,7185138.0,25.1
+55,2025-04-03,M004,Welding-02,Welding,Lantai B,Hidrolik Bocor,1206366.0,10.9
+56,2025-02-19,M002,Press-02,Stamping,Lantai A,Bearing Aus,9182056.0,6.4
+57,2025-06-25,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,10438934.0,24.9
+58,2025-02-06,M001,Press-01,Stamping,Lantai A,Overheat,8013476.0,13.7
+59,2025-02-11,M002,Press-02,Stamping,Lantai A,Overheat,2741046.0,8.3
+60,2025-06-07,M005,Assembly-01,Assembly,Lantai C,Belt Putus,10831933.0,25.4
+61,2025-01-20,M002,Press-02,Stamping,Lantai A,Overheat,13889441.0,17.5
+62,2025-04-24,M005,Assembly-01,Assembly,Lantai C,Belt Putus,7665553.0,12.6
+63,2025-01-31,M002,Press-02,Stamping,Lantai A,Overheat,12923821.0,5.6
+64,2025-02-03,M002,Press-02,Stamping,Lantai A,Sensor Error,10516863.0,28.3
+65,2025-04-21,M001,Press-01,Stamping,Lantai A,Overheat,2063352.0,28.7
+66,2025-01-31,M003,Welding-01,Welding,Lantai B,Bearing Aus,1460587.0,24.2
+67,2025-06-04,M002,Press-02,Stamping,Lantai A,Belt Putus,13567036.0,7.1
+68,2025-03-13,M005,Assembly-01,Assembly,Lantai C,Hidrolik Bocor,5606947.0,30.9
+69,2025-05-10,M002,Press-02,Stamping,Lantai A,Bearing Aus,1937032.0,21.0
+70,2025-02-19,M003,Welding-01,Welding,Lantai B,Overheat,13574074.0,19.6
+71,2025-02-24,M005,Assembly-01,Assembly,Lantai C,Sensor Error,5813714.0,21.4
+72,2025-02-16,M003,Welding-01,Welding,Lantai B,Sensor Error,6649332.0,18.8
+73,2025-03-22,M001,Press-01,Stamping,Lantai A,Sensor Error,2099584.0,5.3
+74,2025-05-23,M002,Press-02,Stamping,Lantai A,Bearing Aus,5257673.0,4.6
+75,2025-03-21,M004,Welding-02,Welding,Lantai B,Overheat,8531780.0,10.8
+76,2025-01-18,M004,Welding-02,Welding,Lantai B,Hidrolik Bocor,3099811.0,36.0
+77,2025-04-23,M005,Assembly-01,Assembly,Lantai C,Bearing Aus,2228659.0,14.5
+78,2025-02-13,M001,Press-01,Stamping,Lantai A,Hidrolik Bocor,14640509.0,12.5
+79,2025-02-01,M002,Press-02,Stamping,Lantai A,Sensor Error,11015407.0,10.4
+80,2025-03-11,M004,Welding-02,Welding,Lantai B,Hidrolik Bocor,7399481.0,21.9
+81,2025-03-13,M002,Press-02,Stamping,Lantai A,Sensor Error,2066532.0,9.4
+82,2025-02-04,M001,Press-01,Stamping,Lantai A,Bearing Aus,7665553.0,30.0
+83,2025-02-15,M004,Welding-02,Welding,Lantai B,Belt Putus,10348463.0,5.9
+84,2025-01-20,M005,Assembly-01,Assembly,Lantai C,Sensor Error,11994606.0,7.7
+85,2025-03-08,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,12237483.0,19.7
+86,2025-04-21,M001,Press-01,Stamping,Lantai A,Sensor Error,7665553.0,30.8
+87,2025-02-15,M005,Assembly-01,Assembly,Lantai C,Hidrolik Bocor,13328153.0,6.3
+88,2025-04-10,M004,Welding-02,Welding,Lantai B,Bearing Aus,8748401.0,17.9
+89,2025-05-01,M004,Welding-02,Welding,Lantai B,Belt Putus,12888096.0,18.5
+90,2025-04-07,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,11613826.0,10.6
+91,2025-02-02,M003,Welding-01,Welding,Lantai B,Hidrolik Bocor,12238525.0,21.2
+92,2025-04-08,M001,Press-01,Stamping,Lantai A,Sensor Error,5504574.0,13.2
+93,2025-03-05,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,9091709.0,32.8
+94,2025-03-28,M002,Press-02,Stamping,Lantai A,Bearing Aus,8307044.0,1.8
+95,2025-05-12,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,795833.0,17.2
+96,2025-05-27,M002,Press-02,Stamping,Lantai A,Hidrolik Bocor,8801810.0,29.2
+97,2025-03-28,M002,Press-02,Stamping,Lantai A,Belt Putus,12266129.0,24.2
+98,2025-04-22,M002,Press-02,Stamping,Lantai A,Sensor Error,9713941.0,35.1
+99,2025-02-24,M003,Welding-01,Welding,Lantai B,Hidrolik Bocor,1189205.0,35.9
+100,2025-01-24,M005,Assembly-01,Assembly,Lantai C,Bearing Aus,9082038.0,10.2
